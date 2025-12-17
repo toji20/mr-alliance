@@ -127,25 +127,6 @@ html {
 }
 
 body {
-  overflow-y: auto;
   scrollbar-width: thin;
-  scrollbar-color: #d6d3d1 #f5f5f4;
   scroll-behavior: smooth;
-}
-
-::-webkit-scrollbar {
-  width: 8px;
-}
-
-::-webkit-scrollbar-track {
-  background: #f5f5f4;
-}
-
-::-webkit-scrollbar-thumb {
-  background: #d6d3d1;
-  border-radius: 4px;
-}
-
-::-webkit-scrollbar-thumb:hover {
-  background: #a8a29e;
 }

@@ -28,7 +28,7 @@ export default function HomeLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="ru">
       <link rel="icon" data-rh="true" href="/mrlogo.png" />
       <body
         className={`${oswald.variable} antialiased`}
